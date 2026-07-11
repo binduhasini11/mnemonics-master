@@ -1,0 +1,6 @@
+{
+  "name": "Mnemonics Master",
+  "description": "A clever memory coach for CBSE school students that turns lists, facts, formulas, and complex concepts into simple, catchy acronyms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
